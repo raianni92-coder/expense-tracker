@@ -1,0 +1,22 @@
+<html>
+    <head>
+        <title>Expense tracker</title>
+        <link rel="stylesheet" type="text/CSS" href="style.css"/>
+    </head>
+    <body>
+        <div class="container">
+            <h1>Expense Tracker</h1>
+            <form id="expense-form">
+                <input type="text" id="expense-name" placeholder="Expense Name" required>
+                <input type="number" id="expense-amount" placeholder="expense Amount" required>
+                <button type="submit">Add Expense</button>
+            </form>
+            <h2>Expenses</h2>
+            <ul id="expense-list"></ul>
+            <h2>
+                Total:₹<span id="total-amount">0</span>
+            </h2>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
